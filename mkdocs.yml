@@ -1,0 +1,41 @@
+site_name: Git Guide
+site_author: "Marwa Abubaker"
+site_url: "https://5marvv.github.io/GitHub/"
+site_description: "A comprehensive guide to Git version control and GitHub workflows."
+
+repo_name: "5marvv/GitHub Handbook"
+repo_url: "https://github.com/5marvv/GitHub"
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: grey
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: grey
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.expand
+    - content.code.copy
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - search.share
+
+nav:
+  - Welcome: index.md
+  - GitHub: basics.md
+  - Basics: supplement.md
+  - Branches: branching.md
+  - Juggling: juggling.md
+  - Milestones: tags.md
+  - Remotes: remotes.md
